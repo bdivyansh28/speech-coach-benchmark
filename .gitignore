@@ -1,0 +1,34 @@
+# Environment & secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sample videos over 50MB in sample_videos/
+# Note: .gitignore matches path patterns rather than file sizes.
+# Ignore large/custom video files in sample_videos/ while keeping the small
+# synthetic test fixture (<50MB) tracked.
+sample_videos/*.mp4
+sample_videos/*.mov
+sample_videos/*.avi
+sample_videos/*.mkv
+sample_videos/*.webm
+!sample_videos/test_sample.mp4
